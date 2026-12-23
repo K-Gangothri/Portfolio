@@ -1,55 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K Gangothri | Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container {
+      background: #ffffff;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      border-bottom: 2px solid #f1f5f9;
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+    }
+    .header img {
+      width: 110px;
+      height: 125px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #cbd5e1;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      color: #0f172a;
+    }
+    .tagline {
+      color: #475569;
+      font-size: 15px;
+      margin: 6px 0 0;
+    }
+    h2 {
+      color: #1d4ed8;
+      font-size: 18px;
+      border-left: 4px solid #1d4ed8;
+      padding-left: 10px;
+      margin-top: 26px;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    li {
+      margin-bottom: 12px;
+    }
+    .subtext {
+      color: #64748b;
+      font-size: 14px;
+    }
+    .skills-badge {
+      display: inline-block;
+      background: #eff6ff;
+      color: #1e40af;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      margin: 4px 6px 4px 0;
+    }
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #f1f5f9;
+      font-size: 13px;
+      color: #64748b;
+    }
+    @media (max-width: 500px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
 <body>
-    <header>
+  <div class="container">
+    <div class="header">
+      <img src="Passport_Photo.jpeg" alt="K Gangothri">
+      <div>
         <h1>K Gangothri</h1>
-        <p>I Love to explore :) </p>
-        <img src="./Passport_Photo.jpeg" alt="pic" height="100px" width="100px">
-        <hr>
-    </header>
+        <p class="tagline">B.Tech Computer Science Engineering Graduate | Focused on Java &amp; Web Development</p>
+      </div>
+    </div>
 
-    <section>
-        <h2>Education</h2>
-        <ul>
-            <li><b>Class X (ICSE)</b>: 90% </li>
-            <li><b>2nd PUC (State) </b>: 95.67%</li>
-            <li><b>Bachelor in Technology (CSE)</b>: 8.45 CGPA</li>
-        </ul>
-        <hr>
-    </section>
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <strong>Bachelor of Technology (B.Tech) in Computer Science and Engineering</strong> — Presidency University, Bengaluru<br>
+        <span class="subtext">2022 – 2026 | CGPA: 8.45 / 10</span>
+      </li>
+      <li>
+        <strong>Class XII (2nd PUC – State Board)</strong> — Jnanaamrutha PU College, Ballari<br>
+        <span class="subtext">2021 | Percentage: 95.67%</span>
+      </li>
+      <li>
+        <strong>Class X (ICSE)</strong> — Basavarajeswari Public School &amp; College, Ballari<br>
+        <span class="subtext">2019 | Percentage: 90%</span>
+      </li>
+    </ul>
 
-    <section>
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML, CSS, JavaScript, Bootstrap</li>
-            <li>NodeJs , SQL ,MongoDB</li>
-            <li>ReactJS</li>
-            <li>Java, C++</li>
-        </ul>
-        <hr>
-    </section>
+    <h2>Technical Skills</h2>
+    <div>
+      <span class="skills-badge">HTML</span>
+      <span class="skills-badge">CSS</span>
+      <span class="skills-badge">JavaScript</span>
+      <span class="skills-badge">Bootstrap</span>
+      <span class="skills-badge">Java</span>
+      <span class="skills-badge">C++</span>
+      <span class="skills-badge">SQL</span>
+      <span class="skills-badge">Git &amp; GitHub</span>
+    </div>
 
-    <section>
-        <h2>Hobbies</h2>
-        <ul>
-            <li>Reading</li>
-            <li>Singing</li>
-        </ul>
-        <hr>
-    </section>
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <strong>Personal Developer Portfolio</strong><br>
+        <span class="subtext">Built and deployed a responsive personal portfolio webpage using HTML and CSS, hosted live on GitHub Pages.</span>
+      </li>
+    </ul>
 
-    <footer>
-        <h2>Contact Me</h2>
-        <ul>
-            <li><b>Email :</b>gangothri1643@gmail.com</li>
-            <li><a href="https://www.linkedin.com/in/k-gangothri  ">Linkedin</a></li>
-        </ul>
-        <h3>Made with &hearts; by me</h3>
-    </footer>
+    <h2>Contact</h2>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:gangothri1643@gmail.com">gangothri1643@gmail.com</a></li>
+      <li><strong>GitHub:</strong> <a href="https://github.com/K-Gangothri" target="_blank">github.com/K-Gangothri</a></li>
+      <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/k-gangothri" target="_blank">Connect on LinkedIn</a></li>
+    </ul>
+
+    <div class="footer">
+      Made with &hearts; by K Gangothri
+    </div>
+  </div>
 </body>
 </html>
